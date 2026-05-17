@@ -27,7 +27,6 @@ Companion repository for the paper:
 
 ### Download Dataset
 - **Mendeley Data:** https://doi.org/10.17632/ktnx66vtmc.1
-- **Roboflow Universe:** https://universe.roboflow.com/bdpothole/bdpothole-1406
 
 ---
 
