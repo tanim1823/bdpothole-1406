@@ -6,8 +6,9 @@
 
 Companion repository for the paper:
 > **"BDPothole: A Balanced, Annotated Benchmark Dataset for Pothole Detection on Bangladesh Road Networks with Multi-Architecture Evaluation"**
+>
 > Tanvir Hasan Tanim, Md. Rafiz Khan, Md. Monirul Islam Moni
-> Department of Computer Science and Engineering, Khwaja Yunus Ali University, Bangladesh
+> Department of Computer Science and Engineering, Khwaja Yunus Ali University, Sirajganj, Bangladesh
 
 ---
 
@@ -32,7 +33,8 @@ Companion repository for the paper:
 
 ## 📊 Benchmark Results
 
-All models trained for **30 epochs** on **2× NVIDIA Tesla T4 GPUs** (Kaggle), image size **640×640**, initialized from COCO pre-trained weights.
+All models trained for **30 epochs** on **2× NVIDIA Tesla T4 GPUs** (Kaggle),
+image size **640×640**, initialized from COCO pre-trained weights.
 
 | Model | mAP@0.5 | mAP@0.5:0.95 | Precision | Recall | F1 | ROC-AUC |
 |---|---|---|---|---|---|---|
@@ -96,11 +98,16 @@ print(metrics.box.map)   # mAP@0.5
 bdpothole-1406/
 ├── README.md
 ├── requirements.txt
-└── notebooks/
-    └── bdpothole_training.ipynb   ← Kaggle training notebook
+└── releases/
+    └── v1.0/              ← Model weights (see Releases tab)
+        ├── best_YOLOv8s.pt
+        ├── best_YOLOv8n.pt
+        ├── best_YOLOv8m.pt
+        ├── best_YOLOv11s.pt
+        └── best_RTDETR.pt
 ```
 
-> Model weights are in [Releases](https://github.com/tanim1823/bdpothole-1406/releases/tag/v1.0) (not in the repo due to file size).
+> Model weights are in the [Releases](https://github.com/tanim1823/bdpothole-1406/releases/tag/v1.0) tab.
 
 ---
 
@@ -112,17 +119,18 @@ bdpothole-1406/
 | Image size | 640 | 640 |
 | Batch size | 32 | 8 |
 | Optimizer | SGD | AdamW |
-| Hardware | 2× Tesla T4 | 1× Tesla T4 |
+| Hardware | 2× Tesla T4 (Kaggle) | 1× Tesla T4 (Kaggle) |
 | Framework | Ultralytics 8.4.47 | Ultralytics 8.4.47 |
 | Pre-training | COCO | COCO |
+| Seed | 42 | 42 |
 
 ---
 
 ## 📝 Citation
 
-If you use this dataset or weights in your research, please cite:
+If you use this dataset or weights, please cite both:
 
-**Dataset:**
+**Dataset (Mendeley Data):**
 ```bibtex
 @data{tanim2026dataset,
   author    = {Tanim, Tanvir Hasan and Khan, Md Rafiz and Moni, Md. Monirul Islam},
@@ -149,16 +157,17 @@ If you use this dataset or weights in your research, please cite:
 
 ## 📄 License
 
-This dataset and model weights are released under the
-[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license.
+Released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
 ---
 
 ## 👥 Authors
 
-- **Tanvir Hasan Tanim** — tanvirhasantanim02@gmail.com
-- **Md. Rafiz Khan** — khanrafiz633@gmail.com
-- **Md. Monirul Islam Moni** — monirulislammoni@gmail.com
+| Name | Email |
+|---|---|
+| Tanvir Hasan Tanim | tanvirhasantanim1823@gmail.com |
+| Md. Rafiz Khan | khanrafiz633@gmail.com |
+| Md. Monirul Islam Moni | monirulislammoni72@gmail.com |
 
 Department of Computer Science and Engineering,
 Khwaja Yunus Ali University, Sirajganj, Bangladesh
